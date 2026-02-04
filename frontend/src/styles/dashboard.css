@@ -1,0 +1,50 @@
+/* Dashboard styles */
+.dashboard-container {
+    padding: 40px 0;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.order-card {
+    background: var(--white);
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.status-badge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.status-pending {
+    background: #fff9db;
+    color: #f08c00;
+}
+
+.status-cleaning {
+    background: #e7f5ff;
+    color: #1c7ed6;
+}
+
+.status-completed {
+    background: #ebfbee;
+    color: #37b24d;
+}
+
+.status-delivered {
+    background: #f3f0ff;
+    color: #7048e8;
+}
